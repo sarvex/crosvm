@@ -43,7 +43,7 @@ libtest-mimic = "0.6"
 minijail = "*"
 
 [target.'cfg(windows)'.dependencies]
-rand = "0.8"
+rand = "0.9"
 winapi = "*"
 win_util = { path = "../win_util"}
 protobuf = "3.2"
